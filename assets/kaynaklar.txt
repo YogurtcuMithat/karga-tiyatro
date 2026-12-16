@@ -1,0 +1,24 @@
+Karga Tiyatro | Açılış sahnesi
+
+Ses tasarımı
+sahne.mp3, üç CC0 alan kaydının kesilip katmanlanması ve özgün atmosfer, kanat ve geçiş efektleri ile birleştirilmesiyle oluşturuldu. Kaynaklar aşağıdadır.
+
+“Raven Croak or Crow Caw” — fudgealtoid
+https://freesound.org/people/fudgealtoid/sounds/716962/
+
+“Crow Cawing” — tripjazz
+https://freesound.org/people/tripjazz/sounds/509103/
+
+“Crows.wav” — ken788
+https://freesound.org/people/ken788/sounds/386768/
+
+CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Yazı tipi
+Cinzel — The Cinzel Project Authors, SIL Open Font License 1.1
+https://github.com/google/fonts/tree/main/ofl/cinzel
+Lisans metni OFL.txt dosyasındadır.
+
+Görseller
+Orman ve karga bu giriş sahnesi için üretildi. Uçuş, kadın silüeti, tüyler ve sürü hareketleri Canvas üzerinde çizilir.

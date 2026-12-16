@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08080a">
+  <title>Karga Tiyatro — Perdeyi Aç</title>
+  <meta name="description" content="Karga Tiyatro’nun sesli açılış sahnesi.">
+  <link rel="stylesheet" href="sahne.css">
+  <script defer src="sahne.js"></script>
+</head>
+<body>
+<main id="stage" data-state="gate">
+  <div class="art" aria-hidden="true">
+    <img id="forest" src="assets/orman.webp" width="1672" height="941" alt="" fetchpriority="high">
+    <div class="shade"></div>
+    <canvas id="sky"></canvas>
+    <img id="raven" src="assets/karga.webp" width="1942" height="809" alt="" fetchpriority="high">
+    <canvas id="action"></canvas>
+  </div>
+  <header>
+    <div class="seal" aria-hidden="true">
+      <svg viewBox="0 0 80 80" fill="currentColor">
+        <circle cx="40" cy="40" r="39" fill="#cb2228"/>
+        <path d="M6 65 15 55 18 50Q19 41 30 32L41 23C46 16 52 14 59 18L62 21Q73 23 74 28L64 26 58 28Q53 30 53 35C52 44 45 49 39 51L36 57 42 59 44 61 36 60 31 60 33 58 34 53 30 54 26 58 31 61 23 60 22 58 25 55 18 59 10 67 12 62ZM52 21Q55 25 57 21Z" fill="#08080a" fill-rule="evenodd"/>
+        <path d="M20 51 29 39 44 30 32 40ZM50 32Q42 44 32 47Z" opacity=".8" fill="#b72025"/>
+      </svg>
+    </div>
+    <div class="tools">
+      <button type="button" id="sound" aria-label="Ses" aria-pressed="true" title="Sesi kapat">
+        <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span id="soundText">SES AÇIK</span>
+      </button>
+      <button type="button" id="full" aria-label="Tam ekran" aria-pressed="false" title="Tam ekran">
+        <svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+      </button>
+    </div>
+  </header>
+  <section class="bill" id="bill" aria-labelledby="brand">
+    <h1 id="brand"><span class="name">KARGA</span> <span class="company">TİYATRO</span></h1>
+    <div class="choices">
+      <button type="button" class="primary" id="play" aria-describedby="story">
+        <svg viewBox="0 0 20 20" fill="currentColor" stroke="none"><path d="M4.7 2.6 17.2 10 4.7 17.4Z"/></svg>
+        PERDEYİ AÇ
+      </button>
+      <a class="primary" id="enter" hidden>SAHNEYE GİR <svg viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+      <button type="button" class="primary" id="replay" hidden>
+        <svg viewBox="0 0 24 24"><path d="M3.5 10a8.6 8.6 0 1 1 .6 5M3.5 4v6h6"/></svg>
+        TEKRAR İZLE
+      </button>
+    </div>
+  </section>
+  <footer>
+    <div class="advice" id="tip"><svg viewBox="0 0 24 24"><path d="M3 15v-3a9 9 0 0 1 18 0v3M3 16a3 3 0 0 0 3 3h1v-7H6a3 3 0 0 0-3 3Zm18 0a3 3 0 0 1-3 3h-1v-7h1a3 3 0 0 1 3 3Z"/></svg>Kulaklık önerilir</div>
+    <button type="button" id="pause" hidden>
+      <svg viewBox="0 0 20 20"><path d="M6 3v14m8-14v14" stroke-width="3"/></svg>
+      <span>DURAKLAT</span>
+    </button>
+    <button type="button" id="skip">GİRİŞİ ATLA <svg viewBox="0 0 36 20"><path d="M1 10h32m-7-7 7 7-7 7"/></svg></button>
+  </footer>
+  <div class="track" aria-hidden="true" hidden><div></div></div>
+  <p class="sr" id="story">Kızıl ayın önünden süzülen karga yaklaşırken sırtı dönük bir kadının gölgesine dönüşür. Kadın yüzünü çevirdiğinde bir karga sürüsü çığlıklar ve kanat sesleriyle izleyiciye doğru uçar.</p>
+  <div class="sr" id="notice" role="status"></div>
+  <audio id="score" src="assets/sahne.mp3" preload="auto"></audio>
+</main>
+</body>
+</html>
